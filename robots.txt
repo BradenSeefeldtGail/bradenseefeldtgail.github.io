@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bradenseefeldtgail.github.io/sitemap.xml
