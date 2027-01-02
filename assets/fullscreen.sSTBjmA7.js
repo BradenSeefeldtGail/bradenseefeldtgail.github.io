@@ -1,0 +1,1 @@
+function e(e,t){e?.addEventListener(`click`,async()=>{if(!t.requestFullscreen)t.webkitEnterFullscreen?.();else try{if(await t.requestFullscreen(),t.videoHeight>t.videoWidth)return;await screen.orientation.lock?.(`landscape`)}catch{}})}export{e as t};
